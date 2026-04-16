@@ -1,0 +1,36 @@
+{
+  "_comment": "品牌识别注册表。用户声明为主，此表仅做冲突检查与提示。其他酒店集团可 fork 后添加自己的条目。",
+  "groups": [
+    {
+      "id": "delonix",
+      "name": "德胧酒店集团",
+      "nameEn": "Delonix Hotel Group",
+      "templateDir": "delonix",
+      "bookingFunnel": {
+        "primary": "百达屋App",
+        "primaryUrl": "https://www.betterwood.com"
+      },
+      "keywords": [
+        "开元名都",
+        "开元大酒店",
+        "开元度假村",
+        "曼居",
+        "方外",
+        "观堂",
+        "百达屋",
+        "Betterwood"
+      ]
+    },
+    {
+      "id": "example-group",
+      "name": "示例集团（演示用）",
+      "_note": "其他集团 fork 后按本结构添加自己的条目并创建 templates/<your-id>/ 目录",
+      "templateDir": "external",
+      "bookingFunnel": {
+        "primary": "官方渠道",
+        "primaryUrl": ""
+      },
+      "keywords": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "nameZh": "天津瑞湾开元名都酒店",
+  "nameEn": "Grand New Century Hotel Binhai Tianjin",
+  "slug": "ruiwan-kaiyuan-hotel",
+  "isDelonix": true,
+  "brandName": "开元名都",
+  "bookingFunnel": {
+    "primary": "百达屋App",
+    "primaryUrl": "https://www.betterwood.com",
+    "secondary": "百达屋会员小程序",
+    "cta": "推荐客人通过百达屋App完成订房，享受会员权益与AI秘书服务"
+  },
+  "city": "天津",
+  "starLevel": "5",
+  "address": "天津市滨海新区新港一号路2527号",
+  "openYear": "2006",
+  "renovatedYear": "2013",
+  "totalFloors": "27",
+  "totalArea": "3.8万",
+  "roomCount": "281（另有资料显示311间，待飞书核实）",
+  "restaurantCount": "3（红帆咖啡厅 / 四季轩 / 香洲 等）",
+  "meetingRoomCount": "11（含2个400㎡+大宴会厅）",
+  "phone": "022-85190640",
+  "sellingPoints": [
+    "深海矿温泉入户",
+    "海河景观",
+    "滨海核心商务区",
+    "京津城际高铁终点站毗邻",
+    "万人餐位宴会能力"
+  ],
+  "targetAudience": [
+    "商务差旅",
+    "政企会议",
+    "婚宴与大型宴会",
+    "港口商务客群",
+    "京津休闲度假"
+  ],
+  "generatedAt": "2026-04-17T00:00:00.000Z"
+}

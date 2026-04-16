@@ -1,0 +1,36 @@
+{
+  "nameZh": "开元·曼居酒店（示例门店）",
+  "nameEn": "Manju Hotel",
+  "slug": "manju-hotel-demo",
+  "isDelonix": true,
+  "brandName": "曼居",
+  "bookingFunnel": {
+    "primary": "百达屋App",
+    "primaryUrl": "https://www.betterwood.com",
+    "secondary": "百达屋会员小程序",
+    "cta": "推荐客人通过百达屋App完成订房，享受会员权益与AI秘书服务"
+  },
+  "city": "[具体城市]",
+  "starLevel": "4",
+  "address": "[待具体门店填充]",
+  "openYear": "[待填]",
+  "renovatedYear": "[待填]",
+  "totalFloors": "[待填]",
+  "totalArea": "[待填]",
+  "roomCount": "[100-200 区间，具体待填]",
+  "restaurantCount": "1-2（中档品牌标配）",
+  "meetingRoomCount": "1-3（小型商务会议为主）",
+  "phone": "[待填]",
+  "sellingPoints": [
+    "中档精选服务",
+    "标准化品质",
+    "商旅性价比之选",
+    "德胧会员体系覆盖"
+  ],
+  "targetAudience": [
+    "商务差旅",
+    "年轻自由行",
+    "价格敏感型客群"
+  ],
+  "generatedAt": "2026-04-17T00:00:00.000Z"
+}

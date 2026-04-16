@@ -1,0 +1,81 @@
+{
+  "timestamp": "2026-04-16T23:22:02.927Z",
+  "total": 4,
+  "pass": 4,
+  "warn": 0,
+  "fail": 0,
+  "results": [
+    {
+      "name": "ruiwan-kaiyuan-hotel",
+      "status": "PASS",
+      "brandMode": "delonix",
+      "checks": {
+        "Part 0 方法论": true,
+        "品牌归属": true,
+        "订房出口": true,
+        "酒店基础档案": true,
+        "产品信息": true
+      },
+      "files": [
+        "SKILL.md",
+        "questionnaire-answers.json",
+        "FILLING-GUIDE.md",
+        ".forge-meta.json"
+      ]
+    },
+    {
+      "name": "hangzhou-senbo-resort",
+      "status": "PASS",
+      "brandMode": "delonix",
+      "checks": {
+        "Part 0 方法论": true,
+        "品牌归属": true,
+        "订房出口": true,
+        "酒店基础档案": true,
+        "产品信息": true
+      },
+      "files": [
+        "SKILL.md",
+        "questionnaire-answers.json",
+        "FILLING-GUIDE.md",
+        ".forge-meta.json"
+      ]
+    },
+    {
+      "name": "manju-hotel-demo",
+      "status": "PASS",
+      "brandMode": "delonix",
+      "checks": {
+        "Part 0 方法论": true,
+        "品牌归属": true,
+        "订房出口": true,
+        "酒店基础档案": true,
+        "产品信息": true
+      },
+      "files": [
+        "SKILL.md",
+        "questionnaire-answers.json",
+        "FILLING-GUIDE.md",
+        ".forge-meta.json"
+      ]
+    },
+    {
+      "name": "sample-indie-boutique",
+      "status": "PASS",
+      "brandMode": "external",
+      "checks": {
+        "Part 0 方法论": true,
+        "品牌归属": true,
+        "订房出口": true,
+        "酒店基础档案": true,
+        "产品信息": true
+      },
+      "files": [
+        "SKILL.md",
+        "questionnaire-answers.json",
+        "FILLING-GUIDE.md",
+        ".forge-meta.json"
+      ]
+    }
+  ]
+}

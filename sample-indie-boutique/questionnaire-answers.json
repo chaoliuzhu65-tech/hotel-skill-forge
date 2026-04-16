@@ -1,0 +1,36 @@
+{
+  "nameZh": "示例独立精品酒店",
+  "nameEn": "Sample Independent Boutique Hotel",
+  "slug": "sample-indie-boutique",
+  "isDelonix": false,
+  "brandName": "独立精品酒店",
+  "bookingFunnel": {
+    "primary": "酒店官方微信小程序",
+    "primaryUrl": "https://example-hotel.com",
+    "secondary": "酒店官方电话",
+    "cta": "推荐客人通过酒店官方小程序或官网完成订房"
+  },
+  "city": "[城市]",
+  "starLevel": "4",
+  "address": "[具体地址]",
+  "openYear": "[待填]",
+  "renovatedYear": "[待填]",
+  "totalFloors": "[待填]",
+  "totalArea": "[待填]",
+  "roomCount": "[待填]",
+  "restaurantCount": "[待填]",
+  "meetingRoomCount": "[待填]",
+  "phone": "[待填]",
+  "sellingPoints": [
+    "设计美学",
+    "个性化服务",
+    "在地文化",
+    "小而精"
+  ],
+  "targetAudience": [
+    "年轻中产",
+    "设计爱好者",
+    "小而美度假客群"
+  ],
+  "generatedAt": "2026-04-17T00:00:00.000Z"
+}

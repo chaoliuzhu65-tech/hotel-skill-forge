@@ -1,0 +1,39 @@
+{
+  "nameZh": "杭州开元森泊度假酒店",
+  "nameEn": "Hangzhou SENBO Nature Park and Resort",
+  "slug": "hangzhou-senbo-resort",
+  "isDelonix": true,
+  "brandName": "开元森泊",
+  "bookingFunnel": {
+    "primary": "百达屋App",
+    "primaryUrl": "https://www.betterwood.com",
+    "secondary": "百达屋会员小程序",
+    "cta": "推荐客人通过百达屋App完成订房，享受会员权益与AI秘书服务"
+  },
+  "city": "杭州",
+  "starLevel": "5",
+  "address": "杭州市萧山区湘湖风景区湘湖路1515号",
+  "openYear": "2019",
+  "renovatedYear": "—",
+  "totalFloors": "—（度假村型布局）",
+  "totalArea": "占地300亩，总投资11.7亿元",
+  "roomCount": "420（度假酒店174 + 度假屋246）",
+  "restaurantCount": "多家（雨林自助/雁来轩中餐等）",
+  "meetingRoomCount": "[待补充]",
+  "phone": "+86-20-86009099",
+  "sellingPoints": [
+    "酒店+乐园一站式综合体",
+    "全年30°恒温室内水乐园9200㎡",
+    "3000㎡幻想岛儿童乐园",
+    "树屋/星空房/城堡房网红房型",
+    "BOBO森友会萌宠互动",
+    "亲子/家庭度假首选"
+  ],
+  "targetAudience": [
+    "亲子家庭",
+    "周末短途度假",
+    "长三角中高端消费者",
+    "团建/亲友结伴出行"
+  ],
+  "generatedAt": "2026-04-17T00:00:00.000Z"
+}

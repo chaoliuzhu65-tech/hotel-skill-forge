@@ -1,0 +1,37 @@
+{
+  "_comment": "多仓库推送目标配置。每个目标声明自己的可见性，决定是否需要内容变体（删减内部数据）。",
+  "targets": [
+    {
+      "name": "github",
+      "type": "git",
+      "url": "git@github.com:YOUR-ORG/hotel-skills.git",
+      "branch": "main",
+      "subPath": "hotels",
+      "visibility": "public",
+      "_note": "公开版会自动删减 [内部数据] 段落和德胧AI项目细节"
+    },
+    {
+      "name": "feishu",
+      "type": "feishu-wiki",
+      "spaceId": "YOUR_FEISHU_SPACE_ID",
+      "parentNodeId": "YOUR_PARENT_NODE_ID",
+      "visibility": "internal",
+      "_note": "内部版保留完整内容，需对接 feishu-claude-bridge 的 wiki 写入能力"
+    },
+    {
+      "name": "gitlab-internal",
+      "type": "git",
+      "url": "git@gitlab.internal:delonix/hotel-skills.git",
+      "branch": "main",
+      "subPath": "hotels",
+      "visibility": "internal"
+    },
+    {
+      "name": "custom-webhook",
+      "type": "webhook",
+      "url": "https://your-endpoint/skills/import",
+      "visibility": "internal",
+      "authHeader": "Bearer YOUR_TOKEN"
+    }
+  ]
+}
